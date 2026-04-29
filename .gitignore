@@ -7,13 +7,11 @@ __pycache__/
 # Large dataset files (not committed to keep repo lightweight)
 Dataset/
 
-# Model weights and embeddings (large binary files)
-models/*.pt
-results/*.npy
+# Large dataset files (not committed to keep repo lightweight)
+# Model weights, embeddings, and plots are committed as assignment deliverables
 
 # Keep results metadata
 !results/summary.json
-!results/*.png
 
 # OS
 .DS_Store
